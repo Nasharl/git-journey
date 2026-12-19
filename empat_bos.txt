@@ -1,1 +1,6 @@
+<<<<<<< HEAD
 empat 444444
+=======
+empat
+444
+>>>>>>> staging
